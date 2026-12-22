@@ -1,58 +1,32 @@
 <p align="center">
-  <img src="./system-info.svg" alt="System Info" width="100%" />
-</p>
-
-<p align="center">
-  <a href="#-about-me">About Me</a> •
-  <a href="#-currently-learning">Learning Roadmap</a> •
-  <a href="#-featured-projects">Projects</a> •
-  <a href="#-connect--social">Connect</a>
+  <img src="./portrait.svg" width="49%" alt="Potret ASCII Reinhard Gabriel">
+  <img src="./info.svg" width="49%" alt="Reinhard Gabriel. Exploring Cybersecurity and AI. Status: Student. Current focus: Python, Linux. Currently learning: Networking, OOP. Goals: Career in Cybersecurity">
 </p>
 
 ---
 
 ### 👋 About Me
-Hello, I'm **Reinhard**! Saat ini saya adalah pelajar SMA yang sedang mendalami dunia **Cybersecurity**.
 
-* 🌱 Sedang belajar: **Cybersecurity, Networking, Linux, dan Python**
-* 🎯 Target: **Memahami dasar-dasar keamanan siber dan membangun proyek latihan sendiri**
-* 💬 Terbuka untuk berdiskusi seputar: **teknologi, CTF pemula, dan belajar coding**
+Hi, I'm **Reinhard**, a high school student from Indonesia building a strong foundation in **Cybersecurity**.
 
----
+I'm starting from the ground up, mastering the fundamentals to prepare for higher education in tech, with the aim of continuing my studies in **Taiwan**. My long-term vision is to build a **cybersecurity startup** that creates practical, accessible solutions to help protect and empower more people.
 
-### 🛠️ Tools & Technologies
-<p align="left">
-  <img src="https://img.shields.io/badge/Linux-0d1117?style=for-the-badge&logo=linux&logoColor=FCC624" alt="Linux" />
-  <img src="https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python" />
-  <img src="https://img.shields.io/badge/Git-0d1117?style=for-the-badge&logo=git&logoColor=F05032" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/VS%20Code-0d1117?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC" alt="VS Code" />
-</p>
+- 🌱 **Currently learning:** Networking, Linux, Python, and cybersecurity fundamentals
+- 🔭 **Areas of interest:** Cloud Security, AI Security, and IAM
+- 🎯 **Long-term goal:** Build an impactful cybersecurity venture
 
 ---
 
-### 📈 Currently Learning
-<p align="center">
-  <img src="./roadmap.svg" alt="Learning Roadmap" width="100%" />
-</p>
+### 🌱 Currently Learning &amp; Tools
+
+<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"> <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/Networking-0EA5E9?style=for-the-badge&logo=cisco&logoColor=white" alt="Networking"> <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"> <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
 
 ---
 
-### 🚀 Featured Projects
-| Proyek | Deskripsi Singkat | Teknologi |
-| :--- | :--- | :--- |
-| **[Proyek 1](https://github.com/reinhardjgabriel5-lab)** | Segera hadir — proyek latihan pertama. | Python |
-| **[Proyek 2](https://github.com/reinhardjgabriel5-lab)** | Catatan belajar / script sederhana. | Linux / Bash |
+### 🌐 Connect &amp; Social
 
----
-
-### 🤝 Connect & Social
-<p align="left">
-  <a href="https://github.com/reinhardjgabriel5-lab">
-    <img src="https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-</p>
-
-<p align="center">
-  <sub><i>"Start small, stay consistent, keep learning."</i></sub>
+<p>
+  <a href="https://instagram.com/renngabriell"><img src="./instagram.svg" height="42" alt="Instagram"></a>
+  <a href="https://www.tiktok.com/@.jgbriell"><img src="./tiktok.svg" height="42" alt="Tiktok"></a>
+  <a href="mailto:reinhardjgabriel5@gmail.com"><img src="./gmail.svg" height="42" alt="Email"></a>
 </p>
